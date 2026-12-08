@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Food and Drinks Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- internal css: only for stuff on this page -->
+  <style>
+    .hero-note {
+      border: 2px dashed #f4b942;
+      background-color: rgba(255, 255, 255, 0.12);
+      padding: 10px 20px;
+      border-radius: 30px;
+      display: inline-block;
+      margin-top: 10px;
+    }
+    #menu h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background-color: #e8432d;
+      margin: 8px auto 0;
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Delicious <span>Food &amp; Drinks</span></h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <p class="small-title">Fresh. Hot. Made with love.</p>
+      <h2>Good food makes<br>every day better</h2>
+      <p>Burgers, biryani, karahi, pizza and cold drinks, all under one roof.</p>
+      <a href="#menu" class="btn">See the Menu</a>
+      <br><br>
+      <!-- inline css on one element -->
+      <p class="hero-note" style="color: #ffe9b0; font-weight: 600;">Free drink with every family meal on Fridays!</p>
+      <br>
+      <button id="themeBtn" class="btn-light">Switch to night mode</button>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p class="center">Delicious Food and Drinks started in 2015 as a small roadside stall. Today we are a cosy family restaurant, but the recipes have not changed. We use fresh ingredients, a lot of patience and a lot of love for every dish we serve.</p>
+    </section>
+
+    <section id="menu">
+      <h2>Our Menu</h2>
+
+      <h3 class="group">Main Dishes</h3>
+      <div class="dishes">
+        <div class="dish">
+          <img src="assets/images/biryani.svg" alt="Chicken biryani on a plate">
+          <h4>Chicken Biryani</h4>
+          <p>Fragrant rice layered with spiced chicken and fresh mint.</p>
+          <span class="price">Rs. 650</span>
+        </div>
+        <div class="dish">
+          <img src="assets/images/burger.svg" alt="Beef burger">
+          <h4>Zinger Beef Burger</h4>
+          <p>Juicy patty, cheese, lettuce and our special sauce.</p>
+          <span class="price">Rs. 750</span>
+        </div>
+        <div class="dish">
+          <img src="assets/images/karahi.svg" alt="Chicken karahi in a wok">
+          <h4>Chicken Karahi</h4>
+          <p>Half kg, cooked with tomatoes, ginger and green chillies.</p>
+          <span class="price">Rs. 1,650</span>
+        </div>
+        <div class="dish">
+          <img src="assets/images/pizza.svg" alt="Pizza with pepperoni">
+          <h4>Pepperoni Pizza</h4>
+          <p>Medium, stone-baked with loads of melted cheese.</p>
+          <span class="price">Rs. 1,400</span>
+        </div>
+      </div>
+
+      <h3 class="group">Drinks &amp; Desserts</h3>
+      <div class="dishes">
+        <div class="dish">
+          <img src="assets/images/lassi.svg" alt="Mango lassi in a glass">
+          <h4>Mango Lassi</h4>
+          <p>Thick, chilled and made with real mango pulp.</p>
+          <span class="price">Rs. 350</span>
+        </div>
+        <div class="dish">
+          <img src="assets/images/coffee.svg" alt="Iced cold coffee">
+          <h4>Cold Coffee</h4>
+          <p>Creamy iced coffee with a little chocolate on top.</p>
+          <span class="price">Rs. 450</span>
+        </div>
+        <div class="dish">
+          <img src="assets/images/lime.svg" alt="Mint lemonade">
+          <h4>Mint Margarita</h4>
+          <p>Fresh lime, mint and soda. Very refreshing.</p>
+          <span class="price">Rs. 300</span>
+        </div>
+        <div class="dish">
+          <img src="assets/images/brownie.svg" alt="Brownie with ice cream">
+          <h4>Brownie with Ice Cream</h4>
+          <p>Warm chocolate brownie with a scoop of vanilla.</p>
+          <span class="price">Rs. 550</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="hours">
+      <h2>Opening Hours</h2>
+      <div class="hours-box">
+        <p><strong>Monday - Thursday</strong><br>12 PM - 11 PM</p>
+        <p><strong>Friday - Sunday</strong><br>12 PM - 1 AM</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p class="center">Phone: 0300-1234567 | Email: hello@deliciousfooddrinks.com<br>Address: 45 Food Street, Hyderabad</p>
+
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input type="text" id="email" placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Table booking or any question"></textarea>
+
+        <button type="submit">Send Message</button>
+        <p id="formMsg"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Delicious Food and Drinks Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+AI PROMPTS USED - Lab 14 (Restaurant Website)
+
+Prompt 1 - Brand identity
+"I am making a website for a small restaurant in Hyderabad, Pakistan that serves food and drinks. Suggest 5 short, catchy restaurant names and a one-line tagline for each."
+Result: I went with "Delicious Food and Drinks Restaurant" (simple and clear) and the tagline "Good food makes every day better".
+
+Prompt 2 - Section headings and body content
+"Write a short 'About Us' paragraph (3-4 sentences) for a family-run restaurant called Delicious Food and Drinks that started as a roadside stall in 2015. Keep the tone warm and simple."
+Result: Used with small edits in the About section.
+
+Prompt 3 - Product/service descriptions
+"Give me a menu of 8 items for a casual restaurant in Pakistan: 4 main dishes and 4 drinks/desserts. For each one write a one-line description of max 12 words and a realistic 2026 price in Pakistani rupees."
+Result: Chicken Biryani, Zinger Beef Burger, Chicken Karahi, Pepperoni Pizza, Mango Lassi, Cold Coffee, Mint Margarita, Brownie with Ice Cream. I changed a few words and prices.
+
+Prompt 4 - Contact information
+"Generate fake but realistic contact details for a restaurant in Hyderabad, Pakistan: phone number, email, street address and opening hours."
+Result: Used in the Contact and Opening Hours sections. These details are made up for the lab.
+
+Prompt 5 - Promo line
+"Write one short, friendly promotional line offering a free drink to families on Fridays."
+Result: Used in the highlighted note on the home section (I changed "chai" to "drink").
+
+Prompt 6 - Food pictures
+"Make simple flat-style illustrations (SVG) of a biryani plate, burger, karahi, pizza, mango lassi, cold coffee, mint drink and a brownie with ice cream."
+Result: Saved in assets/images/ and used on the menu cards.
